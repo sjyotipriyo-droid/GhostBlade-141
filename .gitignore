@@ -6,3 +6,5 @@ installer_output/
 Quarantine_Vault/
 .ghostblade_baseline.json
 *.spec
+
+.vscode/
